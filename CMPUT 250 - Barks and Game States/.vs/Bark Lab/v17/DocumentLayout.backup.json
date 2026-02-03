@@ -1,0 +1,86 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Repos\\Bark Lab\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7D04427E-BC82-DA6E-3329-15637490FFF7}|Assembly-CSharp.csproj|E:\\Repos\\Bark Lab\\assets\\scripts\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D04427E-BC82-DA6E-3329-15637490FFF7}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D04427E-BC82-DA6E-3329-15637490FFF7}|Assembly-CSharp.csproj|e:\\repos\\bark lab\\assets\\scripts\\animatedentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D04427E-BC82-DA6E-3329-15637490FFF7}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\animatedentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D04427E-BC82-DA6E-3329-15637490FFF7}|Assembly-CSharp.csproj|E:\\Repos\\Bark Lab\\assets\\scripts\\npc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D04427E-BC82-DA6E-3329-15637490FFF7}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\npc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D04427E-BC82-DA6E-3329-15637490FFF7}|Assembly-CSharp.csproj|E:\\Repos\\Bark Lab\\assets\\scripts\\barksystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D04427E-BC82-DA6E-3329-15637490FFF7}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\barksystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AnimatedEntity.cs",
+              "DocumentMoniker": "E:\\Repos\\Bark Lab\\Assets\\Scripts\\AnimatedEntity.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\AnimatedEntity.cs",
+              "ToolTip": "E:\\Repos\\Bark Lab\\Assets\\Scripts\\AnimatedEntity.cs",
+              "RelativeToolTip": "Assets\\Scripts\\AnimatedEntity.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwCYAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T14:43:16.958Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "npc.cs",
+              "DocumentMoniker": "E:\\Repos\\Bark Lab\\Assets\\Scripts\\npc.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\npc.cs",
+              "ToolTip": "E:\\Repos\\Bark Lab\\Assets\\Scripts\\npc.cs",
+              "RelativeToolTip": "Assets\\Scripts\\npc.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T04:42:10.552Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "barkSystem.cs",
+              "DocumentMoniker": "E:\\Repos\\Bark Lab\\Assets\\Scripts\\barkSystem.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\barkSystem.cs",
+              "ToolTip": "E:\\Repos\\Bark Lab\\Assets\\Scripts\\barkSystem.cs",
+              "RelativeToolTip": "Assets\\Scripts\\barkSystem.cs",
+              "ViewState": "AQIAACYAAAAAAAAAAAAzwCwAAABKAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T05:10:47.682Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "player.cs",
+              "DocumentMoniker": "E:\\Repos\\Bark Lab\\Assets\\Scripts\\player.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\player.cs",
+              "ToolTip": "E:\\Repos\\Bark Lab\\Assets\\Scripts\\player.cs",
+              "RelativeToolTip": "Assets\\Scripts\\player.cs",
+              "ViewState": "AgIAAIEAAAAAAAAAAAAowJQAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T05:10:47.687Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

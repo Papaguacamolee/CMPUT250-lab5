@@ -1,0 +1,13 @@
+Class,State,Dialogue
+Normal,Default,Howdy!
+Normal,Default,"What a great day, eh?"
+Normal,Flag,Where'd the flag go?
+Normal,Flag,It's lonely without the flag
+Star,Flag,"Still cloudy, huh?"
+Star,Flag,"Personally, I like it better without the flag"
+Normal,Flag,"As a crab with pants, I'm conflicted about whether or not fishing is an appropriate profession for me but times are tough and I need to put food on the table."
+Star,Default,WHAZZZAAAAAAA
+Star,Default,It's kinda dry out of the water
+Star,Default,You like my dance moves?
+Star,Default,"Oh boy, I sure wish people would respond to me when I talk…"
+Star,Default,"People keep mistaking me for Patrick. I like the guy enough but I wish people recognized me as me, ya know?"
